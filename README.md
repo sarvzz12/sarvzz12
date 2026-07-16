@@ -1,105 +1,253 @@
-<h1 align="center">Hi 👋, I'm Saravana CR</h1>
+<h1 align="center">Hi 👋, I'm Saravanan CR</h1>
+
 <h3 align="center">
-🌐 Full Stack Web Developer | Passionate Problem Solver | Building 
-Modern Web Experiences
+💻 Java Full Stack Developer | Java • Spring Boot • React | Passionate Problem Solver
 </h3>
+
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?
-font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=
-true&width=800&lines=Full+Stack+Web+Developer;JavaScript+%7C+React+
-%7C+Node.js;Always+Learning+New+Technologies;Let's+Build+Something+A
-wesome!" />
-</p>--
-## 🚀 About Me- 💻 I'm a **Full Stack Web Developer** passionate about creating 
-responsive and user-friendly web applications.- 🚀 I enjoy turning ideas into real-world projects.- 🌱 Currently learning **Next.js, TypeScript, and Cloud 
-Technologies**.- 🤝 Open to collaborating on exciting web development and open
-source projects.- 📚 Always exploring modern technologies and best development 
-practices.- ⚡ Fun Fact: **I love solving coding challenges and building 
-useful applications.**--
-## 🌐 Connect With Me
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies;Welcome+to+My+GitHub+Profile!" />
+</p>
+
+---
+
+# 🚀 About Me
+
+- 💻 Passionate **Java Full Stack Developer**
+- 🌱 Currently learning **Spring Boot, React, MySQL & REST APIs**
+- 🚀 Building real-world applications and solving practical problems
+- 💡 Interested in Full Stack Development, AI and Cloud Technologies
+- 🤝 Open to Internship and Freelance opportunities
+- 📚 Always exploring modern technologies
+- ⚡ Fun Fact: I enjoy turning ideas into working applications.
+
+---
+
+# 🌐 Connect With Me
+
 <p align="left">
-<a href="[LinkedIn URL]">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for
-the-badge&logo=linkedin"/>
+
+<a href="https://www.linkedin.com/in/saravanan-cr-a60757320">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="[Portfolio URL]">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for
-the-badge&logo=vercel"/>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
-<a href="mailto:[Email Address]">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the
-badge&logo=gmail"/>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 </a>
-</p>--
+
+</p>
+
+---
+
 # 💻 Tech Stack
+
 <p align="center">
-<img src="https://skillicons.dev/icons?
-i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,firebase,
-tailwind,bootstrap,git,github,vscode,figma,postman,npm,vite"/>
-</p>--
+
+<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,react,nodejs,mysql,mongodb,git,github,vscode,eclipse,postman,figma"/>
+
+</p>
+
+---
+
 # 🚀 Featured Projects
-## 🌍 Portfolio Website
-Modern personal portfolio showcasing projects, skills, and 
-experience.
+
+## 🏭 Textile Compliance Management System
+
+AI-powered web application for monitoring environmental compliance reports in textile industries.
+
+### Features
+
+- Upload laboratory reports
+- Automatic report extraction
+- Compliance Score Calculation
+- Dashboard Analytics
+- Water & Air Quality Monitoring
+- Report History
+
 **Tech Stack**
-`HTML` `CSS` `JavaScript` `React`
-🔗 Live Demo: [Portfolio URL]
-📂 Repository: [GitHub Repository]--
-## 🛒 E-Commerce Website
-A responsive online shopping platform with authentication and cart 
-functionality.
+
+`Java` `Spring Boot` `MySQL` `React`
+
+🔗 Repository:
+https://github.com/YOUR_GITHUB_USERNAME
+
+---
+
+## 🥛 Milk Management Pro
+
+Milk collection and customer management application with billing and monthly reports.
+
+### Features
+
+- Customer Management
+- Morning & Evening Collection
+- Monthly Reports
+- Payment Tracking
+
 **Tech Stack**
-`React` `Node.js` `Express` `MongoDB`
-🔗 Live Demo: [Project URL]
-📂 Repository: [GitHub Repository]--
-## ✅ Task Management App
-A productivity application to organize daily tasks with 
-authentication.
+
+`Java`
+
+`MySQL`
+
+---
+
+## 🌐 Portfolio Website
+
+Modern responsive developer portfolio showcasing projects, skills and achievements.
+
 **Tech Stack**
-`React` `Firebase` `Tailwind CSS`
-🔗 Live Demo: [Project URL]
-📂 Repository: [GitHub Repository]--
+
+`HTML`
+
+`CSS`
+
+`JavaScript`
+
+---
+
 # 📊 GitHub Stats
+
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?
-username=[GitHubUsername]&show_icons=true&theme=tokyonight&hide_bord
-er=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/
-top-langs/?
-username=[GitHubUsername]&layout=compact&theme=tokyonight&hide_borde
-r=true"/>
-</p>--
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
 # 🔥 GitHub Streak
+
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?
-user=[GitHubUsername]&theme=tokyonight&hide_border=true"/>
-</p>--
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
 # 📈 Contribution Graph
+
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?
-username=[GitHubUsername]&theme=tokyo-night"/>
-</p>--
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+
+</p>
+
+---
+
 # 🏆 GitHub Trophies
+
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?
-username=[GitHubUsername]&theme=tokyonight&no-frame=true&margin
-w=10"/>
-</p>--
-# 🛠 Currently Working On- 🚀 Building full-stack web applications.- 🌱 Learning advanced React ecosystem.- ☁️ Exploring cloud deployment and DevOps.- 📱 Improving responsive UI/UX design.--
-# 📚 Currently Learning- TypeScript- Next.js- Docker- AWS- System Design- Backend Architecture--
-# 🎯 Goals for 2025- ✅ Contribute to Open Source- ✅ Build SaaS Applications- ✅ Master Full Stack Development- ✅ Learn Cloud Computing- ✅ Grow My Developer Portfolio--
-# 💡 Favorite Quote
-> "Code is like humor. When you have to explain it, it's bad." – 
-Cory House--
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=15"/>
+
+</p>
+
+---
+
+# 🛠 Languages
+
 <p align="center">
-<img src="https://komarev.com/ghpvc/?
-username=[GitHubUsername]&label=Profile+Views&color=0e75b6&style=fla
-t"/>
-</p>--
+
+<img src="https://skillicons.dev/icons?i=java,js,html,css"/>
+
+</p>
+
+---
+
+# ⚙ Frameworks
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=spring,react,nodejs"/>
+
+</p>
+
+---
+
+# 🗄 Database
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
+</p>
+
+---
+
+# 🧰 Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman,figma"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
+
+- Spring Boot
+- React.js
+- REST APIs
+- MySQL
+- JWT Authentication
+- Docker
+- Cloud Deployment
+- System Design
+
+---
+
+# 🎯 Goals for 2026
+
+✅ Become a Professional Full Stack Developer
+
+✅ Crack a Product-Based Company
+
+✅ Build SaaS Applications
+
+✅ Contribute to Open Source
+
+✅ Learn DevOps
+
+✅ Master Spring Boot
+
+✅ Build AI Integrated Applications
+
+---
+
+# 💡 Quote
+
+> "First, solve the problem. Then, write the code."
+
+— John Johnson
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat"/>
+
+</p>
+
+---
+
 <h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
+
+⭐ Thanks for Visiting My Profile ⭐
+
 </h3>
+
 <p align="center">
-If you like my work, consider giving a ⭐ to my repositories and 
-connecting with me.
+
+If you like my work, don't forget to ⭐ my repositories and connect with me!
+
+Let's build something amazing together 🚀
+
 </p>
