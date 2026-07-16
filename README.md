@@ -34,7 +34,7 @@
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:saravanancr1212@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 </a>
 
@@ -72,7 +72,7 @@ AI-powered web application for monitoring environmental compliance reports in te
 `Java` `Spring Boot` `MySQL` `React`
 
 🔗 Repository:
-https://github.com/YOUR_GITHUB_USERNAME
+https://github.com/sarvzz12
 
 ---
 
